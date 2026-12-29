@@ -27,12 +27,14 @@ Soy desarrollador full stack en Buenos Aires y estudio Ingeniería en Sistemas e
 
 2. **[Cabañas Lola Mora](https://xn--cabaaslolamora-tnb.com)** · Freelance · Enero – Marzo 2026  
    Sitio web de un alojamiento de cabañas en Tandil, donde los huéspedes conocen cada cabaña y consultan directamente con el negocio.
+   - **Diseño:** a cargo de un diseñador, en Figma. Mi trabajo fue el desarrollo, respetando sus decisiones visuales.
    - **Incluye:** galería de fotos, consultas por WhatsApp para cada cabaña, mapa interactivo, reseñas y enlace a las reservas en Booking.
    - **Tecnologías:** Next.js, React, TypeScript, Tailwind CSS, Framer Motion, Google Maps API.
 
 3. **[Cocodrinks](https://cocodrinks.netlify.app)** · Freelance · Diciembre 2024 – Enero 2025  
-   E-commerce de bebidas para una pequeña empresa, desarrollado de forma autónoma.
-   - **Frontend:** búsqueda de productos, carrito de compras y componentes a medida creados junto a un equipo de diseño, con versiones para móvil, tablet y escritorio.
+   E-commerce de bebidas para una pequeña empresa, con toda la programación a mi cargo.
+   - **Diseño:** a cargo de un diseñador, a partir de páginas de referencia. Mi trabajo fue el desarrollo, respetando sus decisiones visuales.
+   - **Frontend:** búsqueda de productos, carrito de compras y componentes a medida, con versiones para móvil, tablet y escritorio.
    - **Backend:** API con un panel de administración protegido, para que el negocio cargue y edite sus productos e imágenes sin tocar código.
    - **Tecnologías:** Astro, React, TypeScript, Tailwind CSS, NestJS, JWT, Multer, PostgreSQL.
 

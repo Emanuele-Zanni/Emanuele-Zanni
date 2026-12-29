@@ -27,12 +27,14 @@ I'm a full stack developer in Buenos Aires, studying Systems Engineering at UADE
 
 2. **[Cabañas Lola Mora](https://xn--cabaaslolamora-tnb.com)** · Freelance · January – March 2026  
    Website for a cabin rental in Tandil, Argentina, where guests explore each cabin and contact the business directly.
+   - **Design:** created by a designer in Figma. My work was the development, following their visual decisions.
    - **Includes:** photo gallery, WhatsApp enquiries for each cabin, interactive map, guest reviews and a link to bookings on Booking.
    - **Technologies:** Next.js, React, TypeScript, Tailwind CSS, Framer Motion, Google Maps API.
 
 3. **[Cocodrinks](https://cocodrinks.netlify.app)** · Freelance · December 2024 – January 2025  
-   Drinks e-commerce for a small business, developed independently.
-   - **Frontend:** product search, shopping cart and custom components created alongside a design team, with mobile, tablet and desktop layouts.
+   Drinks e-commerce for a small business, with all the programming done by me.
+   - **Design:** led by a designer, based on reference websites. My work was the development, following their visual decisions.
+   - **Frontend:** product search, shopping cart and custom components, with mobile, tablet and desktop layouts.
    - **Backend:** API with a protected admin panel, so the business can add and edit its products and images without touching code.
    - **Technologies:** Astro, React, TypeScript, Tailwind CSS, NestJS, JWT, Multer, PostgreSQL.
 
