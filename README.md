@@ -5,7 +5,7 @@ ___
 
 ### Desarrollador Full Stack | React · Next.js · Node.js
 
-Soy desarrollador full stack en Buenos Aires y estudio Ingeniería en Sistemas en UADE. Tengo más de 2 años de experiencia entre pasantías, trabajos freelance y proyectos propios. Construyo aplicaciones completas con **React**, **Next.js**, **NestJS** y **TypeScript**: desde interfaces responsivas hasta APIs con autenticación, pagos y tiempo real.
+Soy desarrollador full stack en Buenos Aires y estudio Ingeniería Informática en UADE. Tengo más de 2 años de experiencia entre pasantías, trabajos freelance y proyectos propios. Construyo aplicaciones completas con **React**, **Next.js**, **NestJS** y **TypeScript**: desde interfaces responsivas hasta APIs con autenticación, pagos y tiempo real.
 
 💼 Disponible para posiciones full time y proyectos freelance.
 
@@ -50,7 +50,7 @@ Soy desarrollador full stack en Buenos Aires y estudio Ingeniería en Sistemas e
 
 ### 💼 Experiencia
 
-- **Pasantía: Desarrollador Web Full Stack en [Libro de Pases](https://landing.librodepases.com)** · Octubre 2024 – Enero 2025
+- **Pasantía: Desarrollador Frontend en [Libro de Pases](https://landing.librodepases.com)** · Septiembre 2024 – Diciembre 2024
   - Rediseñé el menú lateral con carpetas, todavía en uso: un componente reutilizable que permite elegir, en cada vista, si se abre y se cierra de forma automática o manual.
   - Encadené modales para el onboarding de usuarios nuevos y la búsqueda de jugadores.
   - Creé vistas responsivas en React y adapté componentes de Material UI.
@@ -63,7 +63,7 @@ Soy desarrollador full stack en Buenos Aires y estudio Ingeniería en Sistemas e
 
 ### 🎓 Formación e Idiomas
 
-- **UADE:** Ingeniería en Sistemas, julio 2025 – actualidad (2.º año en curso)
+- **UADE:** Ingeniería Informática, julio 2025 – actualidad (2.º año en curso)
 - **Henry Bootcamp:** Desarrollador Web Full Stack, 2024
 - **Instituto Da Vinci:** Analista de Sistemas, dos años cursados
 - **Idiomas:** Español (nativo), Inglés (C2), Portugués (B2)

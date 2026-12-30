@@ -5,7 +5,7 @@ ___
 
 ### Full Stack Developer | React · Next.js · Node.js
 
-I'm a full stack developer in Buenos Aires, studying Systems Engineering at UADE. I have 2+ years of experience across internships, freelance work and personal projects. I build complete applications with **React**, **Next.js**, **NestJS** and **TypeScript**, from responsive interfaces to APIs with authentication, payments and real-time features.
+I'm a full stack developer in Buenos Aires, studying Computer Engineering at UADE. I have 2+ years of experience across internships, freelance work and personal projects. I build complete applications with **React**, **Next.js**, **NestJS** and **TypeScript**, from responsive interfaces to APIs with authentication, payments and real-time features.
 
 💼 Available for full-time positions and freelance projects.
 
@@ -50,7 +50,7 @@ I'm a full stack developer in Buenos Aires, studying Systems Engineering at UADE
 
 ### 💼 Experience
 
-- **Internship: Full Stack Web Developer at [Libro de Pases](https://landing.librodepases.com)** · October 2024 – January 2025
+- **Internship: Frontend Developer at [Libro de Pases](https://landing.librodepases.com)** · September 2024 – December 2024
   - Redesigned the sidebar menu with folders, still in use: a reusable component that lets each view choose whether it opens and closes automatically or manually.
   - Chained modals for new user onboarding and player search.
   - Created responsive React views and adapted Material UI components.
@@ -63,7 +63,7 @@ I'm a full stack developer in Buenos Aires, studying Systems Engineering at UADE
 
 ### 🎓 Education and Languages
 
-- **UADE:** Systems Engineering, July 2025 – present (second year in progress)
+- **UADE:** Computer Engineering, July 2025 – present (second year in progress)
 - **Henry Bootcamp:** Full Stack Web Developer, 2024
 - **Instituto Da Vinci:** Systems Analyst, two years of coursework
 - **Languages:** Spanish (native), English (C2), Portuguese (B2)
